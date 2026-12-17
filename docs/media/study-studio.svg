@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-labelledby="title desc">
+<title id="title">VIA Study</title><desc id="desc">Practice to understand. Understand to solve. Three connected nodes form a loop: Try, See, Solve.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#102823"/><stop offset="1" stop-color="#193c32"/></linearGradient><linearGradient id="glow"><stop stop-color="#72b8a3"/><stop offset="1" stop-color="#e4be84"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9bc7ba" opacity=".28"/></pattern></defs>
+<rect width="1280" height="370" rx="28" fill="url(#bg)"/><path d="M711 0H1252Q1280 0 1280 28V342Q1280 370 1252 370H711Z" fill="url(#dots)"/>
+<path d="M78 296h1124" stroke="#6e9d8c" opacity=".38"/>
+<g font-family="system-ui, sans-serif"><text x="79" y="83" fill="#a3cbbd" font-size="14" font-weight="650" letter-spacing="4.2">VISUALIZE  /  INTERNALIZE  /  APPLY</text>
+<text x="74" y="170" fill="#fbfaf5" font-size="82" font-weight="750" letter-spacing="-5">VIA Study</text>
+<text x="80" y="224" fill="#e1eee6" font-size="26">Practice to understand. Understand to solve.</text>
+<text x="80" y="332" fill="#a3cbbd" font-size="14" letter-spacing="2.4">SEE THE IDEA  /  MAKE THE CONNECTION  /  TRY THE NEXT ONE</text>
+<text x="1200" y="332" fill="#a3cbbd" font-size="14" letter-spacing="1.4" text-anchor="end">01 / THE LEARNING LOOP</text></g>
+<g fill="none"><path d="M770 204C854 204 865 67 970 67S1080 204 1167 204" stroke="#5e9d89" stroke-width="26" opacity=".12"/><path d="M770 204C854 204 865 67 970 67S1080 204 1167 204" stroke="url(#glow)" stroke-width="3"/><path d="M770 228C853 229 918 246 970 285C1020 247 1091 228 1167 228" stroke="#6da795" stroke-width="3" opacity=".85"/></g>
+<g fill="#16362e" stroke-width="2.5"><circle cx="770" cy="204" r="11" stroke="#82c8b2"/><circle cx="970" cy="67" r="11" stroke="#aec5a3"/><circle cx="1167" cy="204" r="11" stroke="#e4be84"/></g>
+<g fill="#eef3e9" font-family="system-ui,sans-serif" font-size="15" font-weight="680" letter-spacing="1" text-anchor="middle"><text x="770" y="180">SEE</text><text x="970" y="104">LEARN</text><text x="1167" y="180">APPLY</text></g></svg>

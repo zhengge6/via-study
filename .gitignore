@@ -1,0 +1,18 @@
+# Local study or private course data, never include it in source distribution
+.env
+.env.*
+.DS_Store
+.openai/
+node_modules/
+__pycache__/
+__smoke-*
+*.ppt
+*.pptx
+*.pdf
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.zip
+*.tar.gz
+
